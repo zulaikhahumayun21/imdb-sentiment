@@ -1,0 +1,6 @@
+data/
+vectors/
+cache/
+logs/
+*.pt
+__pycache__/
