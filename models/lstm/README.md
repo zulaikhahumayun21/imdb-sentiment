@@ -6,9 +6,9 @@
 tokens (batch, up to 256)
   -> Embedding 30000 x 300, initialised from Google News Word2Vec
   -> Dropout 0.25
-  -> Bidirectional LSTM, 1 layer, hidden size {HIDDEN} per direction
+  -> Bidirectional LSTM, 1 layer, hidden size 64 per direction
   -> mean pooling and max pooling over the time steps (padding masked out), concatenated
-  -> Dropout {DROPOUT} -> Linear(4 x {HIDDEN}, 64) -> ReLU -> Dropout {DROPOUT} -> Linear(64, 1)
+  -> Dropout 0.3 -> Linear(4 x 64, 64) -> ReLU -> Dropout 0.3 -> Linear(64, 1)
   -> sigmoid (inside BCEWithLogitsLoss)
 ```
 
@@ -30,7 +30,7 @@ Sequences are packed with `pack_padded_sequence`, so the LSTM doesn't run over t
 
 **Early stopping.** Validation accuracy is checked after every epoch. Training stops after 2 epochs without improvement and the best checkpoint is restored.
 
-**Hyperparameter tuning.** Grid search over learning rate, hidden size and dropout on a 10,000 review subset (8 trials, 3 epochs each). The chosen learning rate was {LR}. See `results.md` for every trial.
+**Hyperparameter tuning.** Grid search over learning rate, hidden size and dropout on a 10,000 review subset (8 trials, 3 epochs each). The chosen learning rate was 0.003. See `results.md` for every trial.
 
 **Truncation.** Reviews longer than 256 tokens keep the first 128 and the last 128 tokens, since people often sum up their opinion at the end.
 

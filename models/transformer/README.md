@@ -7,8 +7,8 @@ tokens (batch, up to 256)
   -> Embedding 30000 x 300, initialised from Google News Word2Vec
   -> Linear(300, 128) projection
   -> + sinusoidal positional encoding
-  -> Dropout {DROPOUT}
-  -> {LAYERS} x TransformerEncoderLayer (d_model 128, 4 heads, feed forward 256, GELU, pre-LayerNorm)
+  -> Dropout 0.1
+  -> 1 x TransformerEncoderLayer (d_model 128, 4 heads, feed forward 256, GELU, pre-LayerNorm)
   -> LayerNorm
   -> mean pooling over non padded tokens
   -> Linear(128, 1)
@@ -30,13 +30,13 @@ I used pre-LayerNorm (`norm_first=True`), since it trains more stably than the o
 
 **Optimizer.** AdamW with weight decay 1e-4.
 
-**Regularisation.** Dropout {DROPOUT} inside the attention and feed forward blocks and on the input.
+**Regularisation.** Dropout 0.1 inside the attention and feed forward blocks and on the input.
 
 **Gradient clipping** at norm 1.0.
 
 **Early stopping** on validation accuracy (patience 2).
 
-**Hyperparameter tuning.** Grid search over learning rate, number of encoder layers and dropout on a 10,000 review subset (8 trials). The chosen learning rate was {LR}. See `results.md`.
+**Hyperparameter tuning.** Grid search over learning rate, number of encoder layers and dropout on a 10,000 review subset (8 trials). The chosen learning rate was 0.001. See `results.md`.
 
 ## Files
 

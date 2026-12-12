@@ -1,0 +1,94 @@
+{
+  "subset": 10000,
+  "epochs": 3,
+  "trials": [
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.3,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.889
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.3,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.885
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.5,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.884
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.5,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.8822
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.3,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.8718
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.3,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.8698
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.5,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.8692
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.5,
+        "bidirectional": true,
+        "freeze": true
+      },
+      "val_accuracy": 0.8538
+    }
+  ]
+}

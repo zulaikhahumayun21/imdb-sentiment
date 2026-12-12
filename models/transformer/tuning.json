@@ -1,0 +1,102 @@
+{
+  "subset": 10000,
+  "epochs": 3,
+  "trials": [
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 1,
+        "ff": 256,
+        "dropout": 0.1,
+        "freeze": true
+      },
+      "val_accuracy": 0.8648
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 2,
+        "ff": 256,
+        "dropout": 0.1,
+        "freeze": true
+      },
+      "val_accuracy": 0.864
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 1,
+        "ff": 256,
+        "dropout": 0.2,
+        "freeze": true
+      },
+      "val_accuracy": 0.8622
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 2,
+        "ff": 256,
+        "dropout": 0.2,
+        "freeze": true
+      },
+      "val_accuracy": 0.8616
+    },
+    {
+      "lr": 0.0003,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 2,
+        "ff": 256,
+        "dropout": 0.1,
+        "freeze": true
+      },
+      "val_accuracy": 0.854
+    },
+    {
+      "lr": 0.0003,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 1,
+        "ff": 256,
+        "dropout": 0.1,
+        "freeze": true
+      },
+      "val_accuracy": 0.8502
+    },
+    {
+      "lr": 0.0003,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 2,
+        "ff": 256,
+        "dropout": 0.2,
+        "freeze": true
+      },
+      "val_accuracy": 0.8488
+    },
+    {
+      "lr": 0.0003,
+      "model_kwargs": {
+        "d_model": 128,
+        "heads": 4,
+        "layers": 1,
+        "ff": 256,
+        "dropout": 0.2,
+        "freeze": true
+      },
+      "val_accuracy": 0.8462
+    }
+  ]
+}

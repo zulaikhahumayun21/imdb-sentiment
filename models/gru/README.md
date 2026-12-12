@@ -6,9 +6,9 @@
 tokens (batch, up to 256)
   -> Embedding 30000 x 300, initialised from Google News Word2Vec
   -> Dropout 0.25
-  -> Bidirectional GRU, 1 layer, hidden size {HIDDEN} per direction
+  -> Bidirectional GRU, 1 layer, hidden size 128 per direction
   -> mean pooling and max pooling over the time steps (padding masked out), concatenated
-  -> Dropout {DROPOUT} -> Linear(4 x {HIDDEN}, 64) -> ReLU -> Dropout {DROPOUT} -> Linear(64, 1)
+  -> Dropout 0.3 -> Linear(4 x 128, 64) -> ReLU -> Dropout 0.3 -> Linear(64, 1)
 ```
 
 The structure is the same as the LSTM model, so the two can be compared directly. The difference is the recurrent cell: a GRU has two gates (reset and update) instead of the LSTM's three, and no separate cell state. That means about 25% fewer recurrent parameters and faster training, and on sentiment tasks it often does as well as an LSTM.
@@ -29,7 +29,7 @@ Padding is skipped with `pack_padded_sequence`, and pooling ignores padded posit
 
 **Early stopping** on validation accuracy (patience 2), restoring the best weights.
 
-**Hyperparameter tuning.** Grid search over learning rate, hidden size and dropout on a 10,000 review subset (8 trials, 3 epochs each). The chosen learning rate was {LR}. The full table is in `results.md`.
+**Hyperparameter tuning.** Grid search over learning rate, hidden size and dropout on a 10,000 review subset (8 trials, 3 epochs each). The chosen learning rate was 0.003. The full table is in `results.md`.
 
 ## Files
 

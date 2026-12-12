@@ -1,0 +1,94 @@
+{
+  "config": {
+    "model": "cnn",
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs": 8,
+    "patience": 2,
+    "unfreeze_epoch": 2,
+    "seed": 42,
+    "model_kwargs": {
+      "filters": 200,
+      "kernel_sizes": [
+        3,
+        4,
+        5
+      ],
+      "dropout": 0.3,
+      "freeze": true
+    }
+  },
+  "best_val_accuracy": 0.915,
+  "test": {
+    "accuracy": 0.9192,
+    "precision": 0.9059,
+    "recall": 0.9356,
+    "f1": 0.9205,
+    "roc_auc": 0.974,
+    "confusion_matrix": [
+      [
+        2257,
+        243
+      ],
+      [
+        161,
+        2339
+      ]
+    ]
+  },
+  "parameters": 9722401,
+  "trainable_parameters": 9722401,
+  "train_minutes": 2.9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5016,
+      "val_loss": 0.3208,
+      "val_acc": 0.863,
+      "seconds": 17.4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3858,
+      "val_loss": 0.2725,
+      "val_acc": 0.8824,
+      "seconds": 25.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2776,
+      "val_loss": 0.26,
+      "val_acc": 0.891,
+      "seconds": 25.4
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2015,
+      "val_loss": 0.2122,
+      "val_acc": 0.9148,
+      "seconds": 25.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.136,
+      "val_loss": 0.2227,
+      "val_acc": 0.915,
+      "seconds": 25.4
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0857,
+      "val_loss": 0.2289,
+      "val_acc": 0.913,
+      "seconds": 25.5
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0587,
+      "val_loss": 0.237,
+      "val_acc": 0.9146,
+      "seconds": 25.4
+    }
+  ]
+}

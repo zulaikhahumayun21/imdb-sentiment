@@ -1,0 +1,118 @@
+{
+  "subset": 10000,
+  "epochs": 3,
+  "trials": [
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "filters": 200,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.3,
+        "freeze": true
+      },
+      "val_accuracy": 0.8838
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "filters": 200,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.3,
+        "freeze": true
+      },
+      "val_accuracy": 0.8802
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "filters": 100,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.3,
+        "freeze": true
+      },
+      "val_accuracy": 0.88
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "filters": 200,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.5,
+        "freeze": true
+      },
+      "val_accuracy": 0.8772
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "filters": 100,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.3,
+        "freeze": true
+      },
+      "val_accuracy": 0.8746
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "filters": 200,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.5,
+        "freeze": true
+      },
+      "val_accuracy": 0.8722
+    },
+    {
+      "lr": 0.003,
+      "model_kwargs": {
+        "filters": 100,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.5,
+        "freeze": true
+      },
+      "val_accuracy": 0.8696
+    },
+    {
+      "lr": 0.001,
+      "model_kwargs": {
+        "filters": 100,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.5,
+        "freeze": true
+      },
+      "val_accuracy": 0.8646
+    }
+  ]
+}
